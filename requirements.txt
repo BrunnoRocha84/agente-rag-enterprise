@@ -1,0 +1,11 @@
+langchain==0.3.0
+langchain-openai
+langchain-community
+langchain-chroma
+chromadb
+duckdb
+rank_bm25
+unstructured
+pypdf
+tiktoken
+python-dotenv
